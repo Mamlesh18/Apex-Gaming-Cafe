@@ -41,7 +41,7 @@ const SERVICES = [
   },
   {
     icon: '💰',
-    title: 'JUST ₹50/HOUR',
+    title: 'JUST ₹75/HOUR',
     desc: 'Premium gaming experience at an unbeatable price. Affordable fun for everyone in Chennai.',
   },
 ]
@@ -55,7 +55,7 @@ const FLOATING_SYMBOLS = [
 const STATS = [
   { number: 650, suffix: '+', prefix: '', label: 'GAMES' },
   { number: 100, suffix: '+', prefix: '', label: 'FOOD OPTIONS' },
-  { number: 50, suffix: '/HR', prefix: '₹', label: 'ONLY' },
+  { number: 75, suffix: '/HR', prefix: '₹', label: 'ONLY' },
   { number: 5, suffix: '', prefix: '', label: 'PS5 SETUPS' },
 ]
 
@@ -64,7 +64,7 @@ const MARQUEE_ITEMS = [
   { text: '650+ GAMES', type: '' },
   { text: 'PRIVATE BOOTHS', type: 'red' },
   { text: '100+ DISHES', type: '' },
-  { text: '₹50/HOUR', type: 'green' },
+  { text: '₹75/HOUR', type: 'green' },
   { text: 'NETFLIX & CHILL', type: '' },
   { text: 'FROZEN BOTTLE', type: 'red' },
   { text: 'KRISPY KREME', type: '' },
@@ -455,7 +455,7 @@ function About() {
             <span className="feature-icon">💸</span>
             <div>
               <h4>BUDGET FRIENDLY</h4>
-              <p>Starting at just ₹50 per hour</p>
+              <p>Starting at just ₹75 per hour</p>
             </div>
           </div>
         </motion.div>
@@ -601,7 +601,7 @@ function Pricing() {
           <div className="pricing-badge">MOST POPULAR</div>
           <div className="pricing-amount">
             <span className="currency">₹</span>
-            <span className="price">50</span>
+            <span className="price">75</span>
             <span className="period">/HOUR</span>
           </div>
           <p className="pricing-tagline">JUST FIFTY RUPEES!</p>
@@ -780,7 +780,7 @@ function Footer() {
             </h3>
             <p>
               A place made for people who truly love to play. PS5 setups, 650+ games,
-              private booths, and 100+ food options — all starting at just ₹50/hour.
+              private booths, and 100+ food options — all starting at just ₹75/hour.
             </p>
             <div className="footer-symbols">
               🎮 🕹️ 🏆 ⚔️ 💎 👾
